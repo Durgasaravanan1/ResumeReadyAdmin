@@ -1,0 +1,42 @@
+export const notificationsData = [
+  {
+    id: 1,
+    title: 'Bulk upload completed',
+    body: '42 students added from CSIT department.',
+    time: '2 min ago',
+    read: false,
+    type: 'upload',
+  },
+  {
+    id: 2,
+    title: 'Report ready',
+    body: 'June 2026 placement report is now ready.',
+    time: '1 hr ago',
+    read: false,
+    type: 'report',
+  },
+  {
+    id: 3,
+    title: 'Student suspended',
+    body: 'Karthik Bose account has been suspended.',
+    time: '3 hrs ago',
+    read: false,
+    type: 'alert',
+  },
+  {
+    id: 4,
+    title: 'ID pack expiring soon',
+    body: '5 IDs unused from Starter Pack (Jun 2026).',
+    time: 'Yesterday',
+    read: true,
+    type: 'warning',
+  },
+  {
+    id: 5,
+    title: 'Domain verified',
+    body: 'mitpune.edu.in is now verified for sending.',
+    time: '2 days ago',
+    read: true,
+    type: 'success',
+  },
+]; 
